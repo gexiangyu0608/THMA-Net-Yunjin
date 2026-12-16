@@ -1,42 +1,159 @@
 {
-  "terms32": {
+  "terms32_three_raters_complete": {
+    "n_terms": 32,
     "n_raters": 3,
     "completed_per_rater": [
-      31,
+      32,
       32,
       32
     ],
-    "majority_acceptable_count": 32,
-    "majority_acceptable_pct": 100.0,
-    "majority_distractor_valid_count": 32,
-    "majority_distractor_valid_pct": 100.0,
-    "majority_visual_scope": {
-      "scale_dep": 16,
-      "visible": 13,
-      "archive_only": 3
-    }
-  },
-  "pospairs100": {
-    "n_raters": 3,
-    "completed_per_rater": [
-      98,
-      51,
-      99
-    ],
-    "rater_precisions_pct": [
+    "acceptable_pct_per_rater": [
+      96.88,
       100.0,
-      90.2,
-      77.8
+      96.88
     ],
-    "mean_precision_pct": 89.3,
-    "strict_majority_yes": 85,
-    "text_tie": 13,
-    "text_no": 2,
-    "mean_direct_vis_pct": 52.8,
-    "mean_partial_vis_pct": 31.3,
-    "mean_archive_only_pct": 15.9,
-    "r1_r3_overlap_n": 97,
-    "r1_r3_visual_binary_agree_pct": 67.0,
-    "r1_r3_visual_binary_kappa": 0.093
+    "acceptable_mean_pct": 97.92,
+    "acceptable_majority_count": 32,
+    "acceptable_avg_po_pct": 95.8,
+    "acceptable_avg_gwet_ac1": 0.956,
+    "distractor_valid_pct_per_rater": [
+      100.0,
+      100.0,
+      90.62
+    ],
+    "distractor_valid_mean_pct": 96.88,
+    "distractor_majority_count": 32,
+    "distractor_avg_po_pct": 93.8,
+    "distractor_avg_gwet_ac1": 0.931,
+    "visual_majority_counts": {
+      "scale_dep": 15,
+      "visible": 13,
+      "archive_only": 4
+    },
+    "visual_binary_avg_po_pct": 79.2,
+    "visual_binary_avg_gwet_ac1": 0.716,
+    "archive_only_terms_majority": [
+      "绞经织造 (leno gauze weaving)",
+      "五枚缎纹织造 (five-end satin weaving)",
+      "妆花纱 (Zhuanghua polychrome gauze brocade)",
+      "桑蚕丝 (mulberry silkworm silk)"
+    ]
+  },
+  "pospairs100_two_raters_complete": {
+    "n_pairs": 100,
+    "n_raters": 2,
+    "completed_per_rater": [
+      100,
+      100
+    ],
+    "museum_split": {
+      "AIC": 58,
+      "CMA": 42
+    },
+    "text_support_pct_per_rater": [
+      100,
+      78
+    ],
+    "text_support_mean_pct": 89.0,
+    "text_both_yes": 78,
+    "text_split": 22,
+    "text_both_no": 0,
+    "text_po_pct": 78.0,
+    "text_gwet_ac1": 0.726,
+    "visual_per_rater": {
+      "Rater1": {
+        "visible": 41,
+        "partial": 33,
+        "archive_only": 26
+      },
+      "Rater2": {
+        "visible": 34,
+        "partial": 45,
+        "archive_only": 21
+      }
+    },
+    "visual_mean_pct": {
+      "direct": 37.5,
+      "partial": 39.0,
+      "combined_visual": 76.5,
+      "archive_only": 23.5
+    },
+    "visual_conservative_min_pct": {
+      "direct": 20,
+      "partial": 40,
+      "combined_visual": 60,
+      "archive_only": 40
+    },
+    "visual_binary_po_pct": 67.0,
+    "visual_binary_gwet_ac1": 0.485,
+    "visual_3level_po_pct": 44.0,
+    "visual_3level_gwet_ac1": 0.169,
+    "by_category": {
+      "culture": {
+        "n": 16,
+        "text_both_yes": 14,
+        "text_split": 2,
+        "text_both_no": 0,
+        "text_mean_pct": 93.8,
+        "vis_mean_direct_pct": 59.4,
+        "vis_mean_partial_pct": 31.2,
+        "vis_mean_archive_pct": 9.4,
+        "vis_cons_direct_pct": 31.2,
+        "vis_cons_partial_pct": 50.0,
+        "vis_cons_archive_pct": 18.8
+      },
+      "pattern": {
+        "n": 19,
+        "text_both_yes": 13,
+        "text_split": 6,
+        "text_both_no": 0,
+        "text_mean_pct": 84.2,
+        "vis_mean_direct_pct": 73.7,
+        "vis_mean_partial_pct": 13.2,
+        "vis_mean_archive_pct": 13.2,
+        "vis_cons_direct_pct": 63.2,
+        "vis_cons_partial_pct": 10.5,
+        "vis_cons_archive_pct": 26.3
+      },
+      "color": {
+        "n": 6,
+        "text_both_yes": 3,
+        "text_split": 3,
+        "text_both_no": 0,
+        "text_mean_pct": 75.0,
+        "vis_mean_direct_pct": 41.7,
+        "vis_mean_partial_pct": 25.0,
+        "vis_mean_archive_pct": 33.3,
+        "vis_cons_direct_pct": 16.7,
+        "vis_cons_partial_pct": 33.3,
+        "vis_cons_archive_pct": 50.0
+      },
+      "process": {
+        "n": 19,
+        "text_both_yes": 15,
+        "text_split": 4,
+        "text_both_no": 0,
+        "text_mean_pct": 89.5,
+        "vis_mean_direct_pct": 18.4,
+        "vis_mean_partial_pct": 52.6,
+        "vis_mean_archive_pct": 28.9,
+        "vis_cons_direct_pct": 0.0,
+        "vis_cons_partial_pct": 47.4,
+        "vis_cons_archive_pct": 52.6
+      },
+      "material": {
+        "n": 40,
+        "text_both_yes": 33,
+        "text_split": 7,
+        "text_both_no": 0,
+        "text_mean_pct": 91.2,
+        "vis_mean_direct_pct": 20.0,
+        "vis_mean_partial_pct": 50.0,
+        "vis_mean_archive_pct": 30.0,
+        "vis_cons_direct_pct": 5.0,
+        "vis_cons_partial_pct": 47.5,
+        "vis_cons_archive_pct": 47.5
+      }
+    }
   }
 }

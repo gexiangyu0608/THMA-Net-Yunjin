@@ -21,7 +21,7 @@ This repository provides the full reproducible codebase, 300-term Nanjing Yunjin
   - `run_exp_kernel_extensibility.py` — Cross-kernel extensibility (`MV Ridge`, `MV RBF-KRR`, `MV RBF-SVM`) and `MLP+ASL` fusion control.
   - `run_planA_fewshot.py` — Grouped few-shot learning curves (10%--100%, 5 seeds) and zero-positive-in-train analysis.
   - `draw_new_figures.py` — Regenerates publication-grade Times New Roman PDF/SVG/PNG/TIFF figures.
-- `results/` — All raw experimental outputs (CSV/JSON) matching every table and figure in the manuscript, including anonymized three-rater human audit records (`results/human_audit/`) and aggregated inter-rater statistics (`results/exp_human_audit_summary.json`).
+- `results/` — All raw experimental outputs (CSV/JSON) matching every table and figure in the manuscript, including anonymized completed human audit records (`results/human_audit/`: 3 raters × 32 active terms, 2 raters × 100 stratified positive pairs) and aggregated inter-rater statistics (`results/exp_human_audit_summary.json`).
 - `manual_audit_kit/` — Human audit templates and scoring scripts for the 32 active bilingual terms (`terms32_audit_blank.csv`, `score_32_terms_audit.py`), 100 stratified positive `(image, attribute)` pairs (`pospairs100_blank.csv`, `score_100_pospairs_audit.py`), and extended full-set audit templates.
 
 ## Quickstart
