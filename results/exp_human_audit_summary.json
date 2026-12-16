@@ -1,0 +1,42 @@
+{
+  "terms32": {
+    "n_raters": 3,
+    "completed_per_rater": [
+      31,
+      32,
+      32
+    ],
+    "majority_acceptable_count": 32,
+    "majority_acceptable_pct": 100.0,
+    "majority_distractor_valid_count": 32,
+    "majority_distractor_valid_pct": 100.0,
+    "majority_visual_scope": {
+      "scale_dep": 16,
+      "visible": 13,
+      "archive_only": 3
+    }
+  },
+  "pospairs100": {
+    "n_raters": 3,
+    "completed_per_rater": [
+      98,
+      51,
+      99
+    ],
+    "rater_precisions_pct": [
+      100.0,
+      90.2,
+      77.8
+    ],
+    "mean_precision_pct": 89.3,
+    "strict_majority_yes": 85,
+    "text_tie": 13,
+    "text_no": 2,
+    "mean_direct_vis_pct": 52.8,
+    "mean_partial_vis_pct": 31.3,
+    "mean_archive_only_pct": 15.9,
+    "r1_r3_overlap_n": 97,
+    "r1_r3_visual_binary_agree_pct": 67.0,
+    "r1_r3_visual_binary_kappa": 0.093
+  }
+}

@@ -21,8 +21,8 @@ This repository provides the full reproducible codebase, 300-term Nanjing Yunjin
   - `run_exp_kernel_extensibility.py` — Cross-kernel extensibility (`MV Ridge`, `MV RBF-KRR`, `MV RBF-SVM`) and `MLP+ASL` fusion control.
   - `run_planA_fewshot.py` — Grouped few-shot learning curves (10%--100%, 5 seeds) and zero-positive-in-train analysis.
   - `draw_new_figures.py` — Regenerates publication-grade Times New Roman PDF/SVG/PNG/TIFF figures.
-- `results/` — All raw experimental outputs (CSV/JSON) matching every table and figure in the manuscript.
-- `manual_audit_kit/` — Blank double-blind human audit templates (`image_audit_100_blank.csv`, `terminology_audit_300_blank.csv`) and automated Cohen's kappa + post-audit evaluation script (`score_manual_audit.py`).
+- `results/` — All raw experimental outputs (CSV/JSON) matching every table and figure in the manuscript, including anonymized three-rater human audit records (`results/human_audit/`) and aggregated inter-rater statistics (`results/exp_human_audit_summary.json`).
+- `manual_audit_kit/` — Human audit templates and scoring scripts for the 32 active bilingual terms (`terms32_audit_blank.csv`, `score_32_terms_audit.py`), 100 stratified positive `(image, attribute)` pairs (`pospairs100_blank.csv`, `score_100_pospairs_audit.py`), and extended full-set audit templates.
 
 ## Quickstart
 ```bash
@@ -35,6 +35,7 @@ python3 src/extract_cache.py
 python3 scripts/run_exp_cached.py
 python3 scripts/run_exp5_bootstrap.py
 python3 scripts/run_planA_fairness_baselines_eff.py
+python3 scripts/run_exp_kernel_extensibility.py
 python3 scripts/run_planA_fewshot.py
 python3 scripts/run_exp4_cross_museum.py
 python3 scripts/run_exp6_fmd.py
