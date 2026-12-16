@@ -1,0 +1,13 @@
+method,params_M,train_ms_excl,train_ms_incl,infer_ms_img_excl,infer_ms_img_incl,peak_mem_MB,ref_storage_MB,complexity
+Zero-shot SigLIP-2,0.0,0.0,2511.0,0.0003,8.37,0.31,0.09,O(CD)
+Cosine kNN (Multi-view),0.0,0.63,6573.0,0.0097,21.92,7.06,3.0,O(nD_mv)
+Global Ridge,0.0,1.39,2512.4,0.0037,8.37,4.2,0.88,O(n^3 + n^2 C)
+Multi-view Ridge,0.0,2.95,6575.4,0.0128,21.92,5.58,3.0,O(n^3 + n^2 C)
+RBF Kernel Ridge (Multi-view),0.0,43.23,6615.7,0.1424,22.05,4.89,3.0,O(n^3 + n^2 C)
+RBF-SVM (Global),0.0,204.23,2715.2,0.9751,9.35,30.24,0.88,O(C n^2 D)
+Linear Probe,0.025,2601.4,5112.4,0.0001,8.37,0.92,0.0,O(CD)
+CoOp-style,0.555,11384.6,13895.6,0.0982,8.47,0.24,0.0,O(rD + CD)
+DualCoOp-style,0.199,6473.6,8984.6,0.038,8.41,0.18,0.0,O(17CD)
+Query2Label + ASL,0.607,12068.4,14579.4,0.1629,8.53,14.99,0.0,O(C·17·d)
+THMA-Net,0.611,17146.4,22967.6,0.1253,19.53,0.26,0.0,O(|E|r + 17CD)
+THMA-Net + MV Ridge (Val-alpha*),0.611,17149.4,23721.8,0.1381,22.05,5.58,3.0,O(n^3 + |E|r)

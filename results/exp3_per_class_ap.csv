@@ -1,0 +1,65 @@
+partition,class_idx,term_en,category,total_502,group,AP_linear,AP_coop,AP_dual,AP_global_ridge,AP_multiview,AP_full,AP_noGraph,AP_noMHN,AP_mix_full,AP_val_global_alpha,delta_val_minus_ridge,delta_fused_minus_thma
+A,0,Zhuanghua brocade weaving,process,41,Medium,22.65,32.21,18.62,29.62,29.66,22.81,22.09,22.54,28.1,31.78,2.12,5.29
+A,1,Kujin metallic-figured satin brocade,material,11,Tail,31.69,23.23,28.61,38.17,39.56,23.23,25.48,24.84,31.82,44.56,5.0,8.59
+A,2,Kuduan self-patterned monochrome satin,material,22,Medium,12.48,9.47,11.64,7.22,7.89,12.51,10.82,11.66,10.76,10.97,3.08,-1.75
+A,3,gold-thread weaving,process,59,Head,24.6,22.3,27.14,23.25,27.82,24.78,24.17,24.6,26.68,27.23,-0.59,1.9
+A,4,roundel motif,pattern,1,Tail,0.26,0.65,0.27,0.28,0.28,0.27,0.35,0.32,0.36,0.36,0.08,0.09
+A,5,scrolling floral motif,pattern,23,Medium,20.41,23.81,12.15,25.84,34.46,23.82,19.68,24.52,28.42,34.34,-0.12,4.6
+A,6,auspicious cloud motif,pattern,30,Medium,11.91,13.99,24.8,21.51,20.89,16.5,16.25,18.88,19.51,18.7,-2.19,3.01
+A,7,leno gauze weaving,process,63,Head,33.44,30.07,19.15,36.85,45.8,23.17,25.63,22.89,36.57,44.26,-1.54,13.4
+A,8,self-patterned damask weaving,process,62,Head,20.66,22.83,27.31,20.32,26.64,26.86,25.12,28.14,27.59,28.22,1.58,0.73
+A,9,five-end satin weaving,process,147,Head,55.4,57.34,54.7,56.96,61.15,53.98,52.84,56.1,59.16,59.81,-1.34,5.18
+A,10,pile-weft raising,process,17,Medium,31.25,34.93,30.62,35.69,38.13,45.41,42.17,46.43,44.63,40.57,2.44,-0.78
+A,11,striding profile dragon motif,pattern,17,Medium,6.95,6.95,6.37,6.7,7.35,6.08,6.88,5.31,6.61,7.33,-0.02,0.53
+A,12,cloud-and-dragon motif,pattern,5,Tail,3.46,8.51,4.63,3.05,3.59,10.09,9.78,10.42,7.06,4.21,0.62,-3.03
+A,13,detached floral spray motif,pattern,18,Medium,4.67,6.2,7.78,6.8,6.61,5.83,6.6,6.11,6.55,6.23,-0.38,0.72
+A,14,geometric diaper ground,pattern,10,Tail,6.23,3.46,2.74,5.31,6.89,3.65,3.5,3.44,5.84,9.33,2.44,2.19
+A,15,Zhuanghua polychrome satin brocade,material,15,Tail,9.63,10.72,9.14,11.17,10.64,4.93,10.38,6.05,7.4,11.15,0.51,2.47
+A,16,Zhuanghua polychrome gauze brocade,material,4,Tail,6.09,11.43,12.64,11.4,6.23,5.81,6.38,5.87,6.05,8.7,2.47,0.24
+A,17,gold-brocaded satin (Zhijinduan),material,117,Head,57.75,58.34,53.51,60.24,63.64,61.41,59.26,61.31,64.91,64.94,1.3,3.5
+A,18,velvet-pile Yunjin brocade,material,17,Medium,29.23,34.23,28.48,35.69,38.13,41.26,38.53,47.97,41.45,41.0,2.87,0.19
+A,19,spun gold thread,material,61,Head,42.99,49.04,46.08,42.63,51.22,52.63,49.41,55.96,52.97,53.22,2.0,0.34
+A,20,mulberry silkworm silk,material,429,Head,90.93,90.21,91.35,92.6,92.29,90.28,91.7,90.12,91.64,92.29,0.0,1.36
+A,21,warp-faced satin weave,material,174,Head,52.16,57.19,56.59,53.16,58.94,52.29,52.2,52.97,56.97,57.82,-1.12,4.68
+A,22,twill weave structure,material,112,Head,40.47,40.9,35.5,39.08,41.72,41.95,45.22,44.0,43.64,43.66,1.94,1.69
+A,23,plain (tabby) weave structure,material,163,Head,65.85,66.47,59.89,65.1,70.2,67.11,68.01,68.41,70.25,70.37,0.17,3.14
+A,24,brocade scroll-wrapper silk,material,104,Head,94.42,96.61,89.66,95.85,96.47,95.39,96.16,95.51,96.32,95.46,-1.01,0.93
+A,25,moonlight pale blue-white (Yuebai),color,22,Medium,16.66,23.22,13.91,21.63,24.92,24.18,23.72,22.66,24.6,25.34,0.42,0.42
+A,26,malachite mineral green (Shilv),color,16,Medium,33.32,37.88,10.35,39.85,39.19,39.7,39.57,39.29,41.14,42.81,3.62,1.44
+A,27,imperial dragon-robe brocade length,culture,16,Medium,86.52,82.04,74.09,84.7,91.91,85.43,83.81,90.06,88.36,89.51,-2.4,2.93
+A,28,official rank badge (Mandarin square),culture,13,Tail,45.65,40.15,42.71,38.95,52.91,42.47,44.06,45.11,52.39,47.65,-5.26,9.92
+A,29,grand imperial court robe (Chaofu),culture,20,Medium,34.44,44.79,49.44,50.87,52.47,42.03,35.86,42.9,47.0,48.64,-3.83,4.97
+A,30,imperial Yunjin brocades bestowed on Tibetan monasteries,culture,23,Medium,25.37,26.84,29.63,31.79,30.68,17.82,17.17,17.76,28.74,24.01,-6.67,10.92
+A,31,imperial palace furnishing brocades,culture,237,Head,89.06,88.04,85.15,90.5,92.4,88.62,89.33,89.53,91.24,91.79,-0.61,2.62
+B,0,Zhuanghua brocade weaving,process,41,Medium,24.06,35.64,19.72,23.27,33.28,29.45,27.99,26.24,33.02,32.0,-1.28,3.57
+B,1,Kujin metallic-figured satin brocade,material,11,Tail,6.9,13.02,9.31,10.07,17.18,9.07,11.53,8.69,10.69,9.09,-8.09,1.62
+B,2,Kuduan self-patterned monochrome satin,material,22,Medium,9.69,13.49,10.76,8.96,11.97,14.38,15.79,12.44,14.33,13.45,1.48,-0.05
+B,3,gold-thread weaving,process,59,Head,30.89,28.15,24.2,37.09,45.72,29.97,40.05,30.59,39.13,42.96,-2.76,9.16
+B,4,roundel motif,pattern,1,Tail,0.26,0.46,0.94,0.27,0.27,0.35,0.58,0.59,0.43,0.45,0.18,0.08
+B,5,scrolling floral motif,pattern,23,Medium,18.97,15.97,16.54,23.76,23.66,14.93,15.16,12.71,18.81,20.74,-2.92,3.88
+B,6,auspicious cloud motif,pattern,30,Medium,20.55,14.5,16.75,31.36,27.97,20.8,21.55,19.5,24.34,27.64,-0.33,3.54
+B,7,leno gauze weaving,process,63,Head,29.01,31.56,25.17,32.69,38.85,26.67,27.31,25.9,33.78,35.14,-3.71,7.11
+B,8,self-patterned damask weaving,process,62,Head,27.39,37.25,33.89,31.43,39.85,37.88,39.0,36.29,39.53,39.99,0.14,1.65
+B,9,five-end satin weaving,process,147,Head,63.6,57.95,59.79,60.0,64.34,64.91,62.8,59.87,66.43,64.92,0.58,1.52
+B,10,pile-weft raising,process,17,Medium,42.51,44.4,46.34,50.22,54.23,53.61,50.44,57.61,59.86,52.99,-1.24,6.25
+B,11,striding profile dragon motif,pattern,17,Medium,21.74,10.25,13.32,21.16,21.28,19.99,13.52,19.01,21.68,21.81,0.53,1.69
+B,12,cloud-and-dragon motif,pattern,5,Tail,1.67,2.79,3.35,1.35,1.23,3.28,4.0,3.08,1.28,1.34,0.11,-2.0
+B,13,detached floral spray motif,pattern,18,Medium,5.4,5.57,5.16,5.71,6.73,7.08,8.02,7.17,7.29,7.17,0.44,0.21
+B,14,geometric diaper ground,pattern,10,Tail,8.16,3.51,3.71,3.02,2.48,3.65,7.9,7.57,2.93,2.56,0.08,-0.72
+B,15,Zhuanghua polychrome satin brocade,material,15,Tail,13.14,19.06,12.62,18.35,20.73,10.63,18.94,13.96,16.24,20.83,0.1,5.61
+B,16,Zhuanghua polychrome gauze brocade,material,4,Tail,17.81,25.56,6.0,8.98,6.56,27.73,13.7,40.22,16.96,11.36,4.8,-10.77
+B,17,gold-brocaded satin (Zhijinduan),material,117,Head,57.6,54.31,56.52,58.9,59.04,61.03,63.49,62.72,61.54,61.2,2.16,0.51
+B,18,velvet-pile Yunjin brocade,material,17,Medium,41.84,45.31,49.85,50.22,54.23,55.23,47.84,56.85,57.96,51.82,-2.41,2.73
+B,19,spun gold thread,material,61,Head,46.93,44.21,50.19,41.45,52.71,57.7,58.36,57.03,56.9,55.76,3.05,-0.8
+B,20,mulberry silkworm silk,material,429,Head,91.41,92.54,92.37,91.94,93.47,92.59,92.55,92.55,93.13,93.82,0.35,0.54
+B,21,warp-faced satin weave,material,174,Head,57.87,56.35,55.01,54.83,60.18,61.36,59.16,56.91,62.27,62.13,1.95,0.91
+B,22,twill weave structure,material,112,Head,34.31,32.92,36.68,32.52,37.32,38.84,40.2,40.65,39.52,40.25,2.93,0.68
+B,23,plain (tabby) weave structure,material,163,Head,65.24,62.34,60.79,66.75,67.3,63.42,63.79,64.93,67.6,67.4,0.1,4.18
+B,24,brocade scroll-wrapper silk,material,104,Head,95.48,95.26,93.66,95.62,96.36,96.21,95.95,96.1,96.39,96.43,0.07,0.18
+B,25,moonlight pale blue-white (Yuebai),color,22,Medium,12.37,11.03,9.1,9.47,19.6,17.44,17.22,18.8,19.68,20.92,1.32,2.24
+B,26,malachite mineral green (Shilv),color,16,Medium,2.75,2.82,3.02,2.88,2.69,2.55,2.46,2.45,2.69,2.78,0.09,0.14
+B,27,imperial dragon-robe brocade length,culture,16,Medium,67.7,75.63,54.62,81.61,91.18,72.44,85.67,82.21,81.18,86.9,-4.28,8.74
+B,28,official rank badge (Mandarin square),culture,13,Tail,62.69,79.86,46.55,76.84,74.88,64.61,69.79,54.36,69.57,73.73,-1.15,4.96
+B,29,grand imperial court robe (Chaofu),culture,20,Medium,35.46,47.37,39.35,55.89,52.36,52.77,49.71,43.02,53.44,47.99,-4.37,0.67
+B,30,imperial Yunjin brocades bestowed on Tibetan monasteries,culture,23,Medium,18.13,16.42,19.65,22.96,22.48,13.15,13.29,12.43,18.39,17.35,-5.13,5.24
+B,31,imperial palace furnishing brocades,culture,237,Head,89.46,87.43,84.85,90.47,91.29,89.42,88.73,89.39,90.93,91.07,-0.22,1.51

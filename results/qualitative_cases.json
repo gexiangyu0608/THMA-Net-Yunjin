@@ -1,0 +1,142 @@
+[
+  {
+    "sample_id": "aic_12343",
+    "letter": "a",
+    "heading": "AIC \u00b7 Velvet Fragment",
+    "status": "Fusion 4/4 (THMA 3/4)",
+    "gt_count": 8,
+    "hits": 4,
+    "preds": [
+      {
+        "label": "Furnishing brocade",
+        "full_label": "imperial palace furnishing brocades",
+        "score": 0.9,
+        "hit": true
+      },
+      {
+        "label": "Pile-weft raising",
+        "full_label": "pile-weft raising",
+        "score": 0.36,
+        "hit": true
+      },
+      {
+        "label": "Mulberry silk",
+        "full_label": "mulberry silkworm silk",
+        "score": 0.35,
+        "hit": true
+      },
+      {
+        "label": "Velvet-pile Yunjin",
+        "full_label": "velvet-pile Yunjin brocade",
+        "score": 0.34,
+        "hit": true
+      }
+    ],
+    "note": ""
+  },
+  {
+    "sample_id": "aic_58048",
+    "letter": "b",
+    "heading": "AIC \u00b7 Emperor Jifu Robe",
+    "status": "4/4 catalogue hits",
+    "gt_count": 10,
+    "hits": 4,
+    "preds": [
+      {
+        "label": "Mulberry silk",
+        "full_label": "mulberry silkworm silk",
+        "score": 1.0,
+        "hit": true
+      },
+      {
+        "label": "Dragon-robe brocade",
+        "full_label": "imperial dragon-robe brocade length",
+        "score": 0.85,
+        "hit": true
+      },
+      {
+        "label": "Five-end satin",
+        "full_label": "five-end satin weaving",
+        "score": 0.8,
+        "hit": true
+      },
+      {
+        "label": "Warp-faced satin",
+        "full_label": "warp-faced satin weave",
+        "score": 0.78,
+        "hit": true
+      }
+    ],
+    "note": ""
+  },
+  {
+    "sample_id": "cma_148524",
+    "letter": "c",
+    "heading": "CMA \u00b7 Sleeve Panel",
+    "status": "4/4 catalogue hits",
+    "gt_count": 5,
+    "hits": 4,
+    "preds": [
+      {
+        "label": "Mulberry silk",
+        "full_label": "mulberry silkworm silk",
+        "score": 0.8,
+        "hit": true
+      },
+      {
+        "label": "Pale blue-white (Yuebai)",
+        "full_label": "moonlight pale blue-white (Yuebai)",
+        "score": 0.72,
+        "hit": true
+      },
+      {
+        "label": "Dragon-robe brocade",
+        "full_label": "imperial dragon-robe brocade length",
+        "score": 0.65,
+        "hit": true
+      },
+      {
+        "label": "Leno gauze weave",
+        "full_label": "leno gauze weaving",
+        "score": 0.51,
+        "hit": true
+      }
+    ],
+    "note": ""
+  },
+  {
+    "sample_id": "cma_158153",
+    "letter": "d",
+    "heading": "CMA \u00b7 Woman's Robe",
+    "status": "Boundary case (1/4)",
+    "gt_count": 6,
+    "hits": 1,
+    "preds": [
+      {
+        "label": "Mulberry silk",
+        "full_label": "mulberry silkworm silk",
+        "score": 1.0,
+        "hit": true
+      },
+      {
+        "label": "Gold-brocaded satin",
+        "full_label": "gold-brocaded satin (Zhijinduan)",
+        "score": 0.88,
+        "hit": false
+      },
+      {
+        "label": "Five-end satin",
+        "full_label": "five-end satin weaving",
+        "score": 0.87,
+        "hit": false
+      },
+      {
+        "label": "Warp-faced satin",
+        "full_label": "warp-faced satin weave",
+        "score": 0.85,
+        "hit": false
+      }
+    ],
+    "note": "Catalog: leno gauze & Zhuanghua"
+  }
+]

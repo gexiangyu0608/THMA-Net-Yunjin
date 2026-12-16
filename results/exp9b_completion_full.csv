@@ -1,0 +1,4 @@
+predictor,all_recall,common_recall,specific_recall,shuffle_all,shuffle_specific,freq_all,freq_specific
+THMA-Net (pre-fusion),70.34,83.27,36.3,60.58,20.73,70.05,0.0
+Multi-view Ridge,71.62,86.72,33.39,62.27,19.17,70.05,0.0
+Fused (α=0.50),72.94,87.96,32.36,63.46,18.83,70.05,0.0

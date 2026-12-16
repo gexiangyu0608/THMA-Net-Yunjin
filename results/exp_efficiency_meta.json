@@ -1,0 +1,9 @@
+{
+  "siglip2_ms_per_img": 8.37,
+  "spectral_dwt_fft_ms_per_img": 11.03,
+  "hsv_hist_ms_per_img": 2.5,
+  "n_train_fold0": 300,
+  "n_test_fold0": 101,
+  "global_ref_storage_MB": 0.88,
+  "multiview_ref_storage_MB": 3.0
+}

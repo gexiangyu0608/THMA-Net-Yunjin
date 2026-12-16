@@ -1,0 +1,16 @@
+{
+  "aic_count": 314,
+  "cma_count": 188,
+  "shared_title_medium_groups": 0,
+  "shared_group_examples": [],
+  "max_cross_museum_cosine_sim": 0.9492,
+  "cross_pairs_sim_gt_095": 0,
+  "cross_pairs_sim_gt_098": 0,
+  "shared_labels_count": 29,
+  "aic_only_labels": [
+    "Kuduan self-patterned monochrome satin",
+    "roundel motif",
+    "spun gold thread"
+  ],
+  "cma_only_labels": []
+}

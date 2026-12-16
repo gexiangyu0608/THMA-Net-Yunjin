@@ -1,0 +1,5 @@
+partition,fold,class_idx,term_en,category,total_502,train_pos,test_pos
+A,1,4,roundel motif,pattern,1,0,0
+A,2,4,roundel motif,pattern,1,0,1
+B,3,4,roundel motif,pattern,1,0,0
+B,4,4,roundel motif,pattern,1,0,1

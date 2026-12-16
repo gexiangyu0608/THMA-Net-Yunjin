@@ -1,0 +1,9 @@
+direction,model,missing_labels_count,zero_shot_mAP,zero_shot_mAP_sd
+CMA -> AIC,Zero-shot SigLIP-2,3,24.45,0.0
+CMA -> AIC,Linear Probe,3,11.35,0.76
+CMA -> AIC,CoOp-style,3,11.79,1.61
+CMA -> AIC,Global Ridge,3,8.92,0.0
+CMA -> AIC,Multi-view Ridge,3,8.92,0.0
+CMA -> AIC,THMA-Net,3,13.2,3.03
+CMA -> AIC,Fused (α=0.50),3,13.2,3.03
+CMA -> AIC,Fused (Val-α*),3,10.71,2.5

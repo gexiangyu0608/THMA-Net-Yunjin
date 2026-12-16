@@ -1,0 +1,19 @@
+partition,config,ridge_mAP,ridge_EM,ridge_F1,fused_mAP,fused_EM,fused_F1
+A,Full multi-view (6 terms),47.74,10.76,64.17,47.92,8.97,63.51
+A,Equal weights (1/6 each),47.68,10.37,64.01,47.86,8.96,63.55
+A,Without global (G),48.09,12.35,64.9,47.83,9.56,63.8
+A,Without regional mean (M),47.63,12.35,64.95,47.94,8.36,63.16
+A,Without regional std (T),47.92,12.74,64.32,47.81,10.54,63.85
+A,Without spectral (H),47.07,12.34,64.56,47.74,11.15,64.35
+A,Without HSV histogram (Ch),47.59,11.75,64.28,47.6,9.36,63.13
+A,Without quadratic (G*G),46.54,9.36,63.48,47.37,8.37,63.09
+A,Global only (G),44.79,9.16,60.63,47.14,7.96,62.96
+B,Full multi-view (6 terms),48.83,11.75,64.12,48.8,9.75,64.7
+B,Equal weights (1/6 each),48.95,12.14,64.39,48.73,10.34,64.39
+B,Without global (G),48.69,9.75,63.78,48.79,10.94,64.54
+B,Without regional mean (M),49.5,12.54,64.26,49.0,10.35,64.45
+B,Without regional std (T),48.51,12.75,64.36,48.34,9.95,64.28
+B,Without spectral (H),48.87,11.35,62.72,48.77,10.35,64.51
+B,Without HSV histogram (Ch),48.3,11.55,64.63,48.11,10.55,64.51
+B,Without quadratic (G*G),47.51,9.76,63.08,48.06,9.95,64.21
+B,Global only (G),46.11,10.16,62.61,47.03,10.95,63.95

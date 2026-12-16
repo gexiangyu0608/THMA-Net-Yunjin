@@ -1,0 +1,7 @@
+predictor,arm,all_n,all_recall,common_n,common_recall,specific_n,specific_recall
+thma_pre_fusion,image,385,70.34,379,83.27,225,36.3
+thma_pre_fusion,freq,385,70.05,379,95.36,225,0.0
+thma_pre_fusion,shuffle,385,60.58,379,77.29,225,20.73
+fused_mix_full,image,385,72.94,379,87.96,225,32.36
+fused_mix_full,freq,385,70.05,379,95.36,225,0.0
+fused_mix_full,shuffle,385,63.46,379,81.65,225,18.83
