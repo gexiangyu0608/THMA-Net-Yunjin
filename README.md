@@ -43,4 +43,4 @@ python3 scripts/draw_new_figures.py
 ```
 
 ## Authors & Funding
-Xiangyu Ge (co-first), Yu Zhang (co-first), Yang Zhang, Shanya Jin, and Yanmei Liu (corresponding author, `lymcx@126.com`), Nanjing University of Posts and Telecommunications. Supported by the National Undergraduate Innovation and Entrepreneurship Training Program (project `202610293081Z`).
+Xiangyu Ge (co-first), Yu Zhang (co-first), Yang Zhang, Shanya Jin, and Yanmei Liu (corresponding author, `lymcx@126.com`), Nanjing University of Posts and Telecommunications. Supported by the National Language Commission of China (Grant No. `YB145-157`), the Nanjing University of Posts and Telecommunications 2025 Teaching Reform Project (Grant No. `JG00925JX13`), and the National Undergraduate Innovation and Entrepreneurship Training Program (Grant No. `202610293081Z`).
