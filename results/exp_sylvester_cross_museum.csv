@@ -1,0 +1,6 @@
+direction,lambda_g,shared29_mAP,unseen3_mAP,unseen_per_class
+CMA->AIC (full source),0.0,26.67,8.92,"[7.01, 0.32, 19.43]"
+CMA->AIC (full source),0.25,26.69,12.77,"[5.75, 1.79, 30.78]"
+CMA->AIC (full source),0.5,26.69,12.76,"[5.74, 1.79, 30.74]"
+CMA->AIC (full source),1.0,26.71,12.79,"[5.75, 1.72, 30.9]"
+CMA->AIC (full source),2.0,26.73,12.87,"[5.74, 1.67, 31.21]"
