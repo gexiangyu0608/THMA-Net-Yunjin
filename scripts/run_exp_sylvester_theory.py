@@ -57,7 +57,7 @@ def write_csv(path, rows):
 
 
 def build_ontology_laplacian():
-    """Construct 32x32 positive-semidefinite ontology diffusion Laplacian from the 342-node graph."""
+    """Construct exact PSD 32x32 combinatorial graph Laplacian L_G = D - Omega_ont (no clipping)."""
     g = json.load(open(ROOT / "paper/yunjin-thma-net-release/data/ontology/ontology_graph_300.json"))
     with open(ROOT / "paper/revised/manual_audit_kit/terms32_audit_blank.csv", encoding="utf-8-sig") as f:
         t32 = list(csv.DictReader(f))
@@ -76,9 +76,9 @@ def build_ontology_laplacian():
     Om = G_full[np.ix_(active_idx, active_idx)]
     d = np.sqrt(np.diag(Om))
     Om = Om / np.outer(d, d)
-    L_ont = 0.5 * ((np.eye(32) - Om) + (np.eye(32) - Om).T)
-    ev, V = eigh(L_ont)
-    L_ont = V @ np.diag(np.maximum(ev, 0.0)) @ V.T
+    # Exact symmetric combinatorial graph Laplacian L_G = D - Omega_ont (guaranteed PSD since Om >= 0)
+    L_ont = np.diag(Om.sum(1)) - Om
+    L_ont = 0.5 * (L_ont + L_ont.T)
     return L_ont, Om
 
 

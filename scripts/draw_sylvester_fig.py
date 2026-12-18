@@ -107,17 +107,17 @@ def main():
     ax.plot(x_pos, gold_ap, "--s", color=C_ZERO, lw=1.2, ms=3.8, label="Spun gold thread AP")
     ax.axhline(8.92, color="#888888", ls=":", lw=0.8)
     ax.text(0.08, 6.2, "Chance (8.92%)", fontsize=6.2, color="#666666")
-    ax.annotate("+3.95 pp", xy=(4, 12.87), xytext=(2.45, 16.5),
+    ax.annotate("+3.62 pp", xy=(3, 12.54), xytext=(1.95, 16.5),
                 fontsize=6.5, fontweight="bold", color=C_KL_A,
                 arrowprops=dict(arrowstyle="->", lw=0.6, color=C_KL_A))
-    ax.annotate("+11.78 pp", xy=(4, 31.21), xytext=(1.75, 32.5),
+    ax.annotate("+7.99 pp", xy=(4, 27.42), xytext=(1.85, 30.8),
                 fontsize=6.5, fontweight="bold", color=C_ZERO,
                 arrowprops=dict(arrowstyle="->", lw=0.6, color=C_ZERO))
     ax.set_xticks(x_pos)
     ax.set_xticklabels([f"{g:g}" for g in lgs], fontsize=7.3)
     ax.set_xlabel(r"Ontology coupling $\lambda_G$", fontsize=7.8)
     ax.set_ylabel("Target AP / mAP (%)", fontsize=8)
-    ax.set_ylim(4, 36.5)
+    ax.set_ylim(4, 34.5)
     ax.tick_params(axis="y", labelsize=7.2)
     ax.grid(axis="y", linestyle=":", linewidth=0.5, alpha=0.55)
     ax.set_axisbelow(True)
